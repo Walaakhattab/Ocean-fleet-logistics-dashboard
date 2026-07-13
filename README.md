@@ -4,9 +4,6 @@
 
 This project is an interactive logistics dashboard built in Microsoft Excel to monitor vessel operations, shipment performance, and key maritime logistics KPIs.
 
-## Dashboard Preview 
-
-![Ocean_Fleet](Ocean_Fleet.png)
 
 ## Tools Used
 
@@ -33,3 +30,7 @@ This project is an interactive logistics dashboard built in Microsoft Excel to m
 - Charts for operational analysis
 - Port and vessel performance tracking
 - Dynamic dashboard layout
+## Dashboard Preview 
+
+![Ocean_Fleet](Ocean_Fleet.png)
+
